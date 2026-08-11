@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for the TagFoundry Android app.">
+  <title>TagFoundry Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f4f5f0;
+      --surface: #ffffff;
+      --text: #1d211d;
+      --muted: #60685f;
+      --accent: #35664b;
+      --border: #dfe3dc;
+      --notice: #edf4ee;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111411;
+        --surface: #191d19;
+        --text: #edf1eb;
+        --muted: #aeb7ac;
+        --accent: #8bc49f;
+        --border: #303730;
+        --notice: #202b23;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+    }
+
+    main {
+      width: min(780px, calc(100% - 32px));
+      margin: 40px auto;
+      padding: clamp(28px, 6vw, 64px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 16px 48px rgba(20, 30, 22, 0.08);
+    }
+
+    h1, h2, h3 {
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(2rem, 7vw, 3rem);
+    }
+
+    h2 {
+      margin: 48px 0 14px;
+      padding-top: 8px;
+      font-size: 1.45rem;
+      border-top: 1px solid var(--border);
+    }
+
+    h3 {
+      margin: 28px 0 8px;
+      font-size: 1.12rem;
+    }
+
+    p, ul { margin: 0 0 16px; }
+    ul { padding-left: 24px; }
+    li + li { margin-top: 8px; }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    code {
+      padding: 2px 6px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+
+    .dates {
+      margin-bottom: 28px;
+      color: var(--muted);
+    }
+
+    .summary {
+      margin: 28px 0 0;
+      padding: 22px 24px;
+      background: var(--notice);
+      border-radius: 14px;
+    }
+
+    .summary h2 {
+      margin: 0 0 12px;
+      padding: 0;
+      border: 0;
+    }
+
+    .summary ul { margin-bottom: 0; }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 560px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Before publishing, replace [YOUR LEGAL NAME OR BUSINESS NAME] and [YOUR SUPPORT EMAIL]. -->
+  <main>
+    <header>
+      <h1>TagFoundry Privacy Policy</h1>
+      <p class="dates"><strong>Effective date:</strong> 11 August 2026<br>
+        <strong>Last updated:</strong> 11 August 2026</p>
+      <p>This policy explains how TagFoundry (the "App") handles information.</p>
+    </header>
+
+    <section class="summary" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Privacy at a glance</h2>
+      <ul>
+        <li>TagFoundry does not require an account.</li>
+        <li>We do not include advertising, analytics, tracking, or third-party crash reporting.</li>
+        <li>NFC content, saved tags, jobs, and settings are stored locally on your device.</li>
+        <li>We do not operate a server that receives your NFC content or library.</li>
+        <li>Information leaves your device only when needed for Google Play Billing or when you deliberately use a feature that communicates with another app, device, website, or service.</li>
+        <li>We do not sell personal information.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="local-information">
+      <h2 id="local-information">Information stored on your device</h2>
+      <p>Depending on the features you use, the App may store:</p>
+      <ul>
+        <li>NFC content you create, scan, save, write, or emulate. This can include URLs, plain text, Wi-Fi details, contact details, phone numbers, email addresses, messages, and custom NFC records.</li>
+        <li>Your local tag library, write jobs, audit records, verification results, and reports.</li>
+        <li>App preferences, including webhook origins you have approved.</li>
+        <li>The NFC payload currently selected for local device-to-device sharing.</li>
+        <li>A local record of your TagFoundry Pro purchase entitlement.</li>
+      </ul>
+      <p>This information is used only to provide the App's features. It is kept in the App's private storage unless you choose to export or share it.</p>
+    </section>
+
+    <section aria-labelledby="leaving-device">
+      <h2 id="leaving-device">When information may leave your device</h2>
+
+      <h3>Google Play Billing</h3>
+      <p>TagFoundry uses Google Play Billing for the optional one-time TagFoundry Pro purchase. Google processes the payment and related transaction information under Google's own terms and privacy policy. The App receives purchase status and related purchase details needed to unlock or restore Pro, and caches the entitlement locally. We do not receive or store your full payment-card information.</p>
+      <p>For more information, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+      <h3>User-configured webhooks</h3>
+      <p>The Pro action-tag feature can send an HTTP or HTTPS request to a web address that you or the NFC tag supplies, such as a home-automation service. A request is sent only after you take an action and approve the destination origin when required.</p>
+      <p>The destination can receive the request method, headers, and content configured for the action, as well as ordinary network information such as your IP address. The owner of that destination controls its own logging, retention, and use of the request. TagFoundry does not receive a copy. The App refuses to follow a redirect to an unapproved origin.</p>
+      <p>HTTPS encrypts the request in transit. If you deliberately use an <code>http://</code> address, including a local-network address, the request is not protected by HTTPS and could be observed or altered on the network.</p>
+
+      <h3>Links, Smart Pages, and other apps</h3>
+      <p>When you choose to open a URL, launch another app, make a call, send a message or email, connect to Wi-Fi, or perform another external action, Android passes the relevant information to the app or service you selected. Its own privacy policy and terms apply. TagFoundry does not control those third parties.</p>
+      <p>The Smart Page feature writes an HTTPS link to an NFC tag; TagFoundry does not host the linked page.</p>
+
+      <h3>Exports and sharing</h3>
+      <p>You can export libraries, backups, and reports, or share content with another app or storage provider. These transfers occur only when you initiate them. After an export leaves TagFoundry, the selected destination and any copies you make are under your control and may be governed by another provider's privacy policy.</p>
+    </section>
+
+    <section aria-labelledby="permissions">
+      <h2 id="permissions">Device permissions and access</h2>
+      <p>TagFoundry may use the following device capabilities to provide features you request:</p>
+      <ul>
+        <li><strong>NFC:</strong> to read, write, verify, diagnose, protect, emulate, and share compatible NFC records.</li>
+        <li><strong>Network access:</strong> for Google Play Billing and user-configured webhook requests.</li>
+        <li><strong>Wi-Fi controls:</strong> to request or suggest a Wi-Fi connection from compatible action tags.</li>
+        <li><strong>Modify system settings:</strong> only when you grant Android's special permission and run an action that needs it.</li>
+        <li><strong>Vibration:</strong> to provide tactile feedback during NFC and job workflows.</li>
+      </ul>
+      <p>Having a permission does not mean TagFoundry automatically collects or uploads the information available through it.</p>
+    </section>
+
+    <section aria-labelledby="backup">
+      <h2 id="backup">Backup and device transfer</h2>
+      <p>TagFoundry excludes its data from Android cloud backup. Android may transfer the App's local database, such as your saved library, directly to a replacement device during an Android device-to-device migration. App preferences are excluded from that transfer. Device migration is provided and controlled by Android or your device manufacturer.</p>
+    </section>
+
+    <section aria-labelledby="retention">
+      <h2 id="retention">Retention and deletion</h2>
+      <p>Local information remains on your device until you delete the relevant item in the App, clear TagFoundry's app data in Android settings, or uninstall the App. TagFoundry has no user account to delete and no server-side NFC library.</p>
+      <p>Files you exported must be deleted from their saved locations separately. Data sent to a webhook or another service is retained according to that destination's practices. Google manages Google Play transaction records according to its own policies and legal obligations.</p>
+      <p>Because we do not receive your NFC content or maintain a TagFoundry account, we normally have no remote copy of that information to access, correct, or delete.</p>
+    </section>
+
+    <section aria-labelledby="security">
+      <h2 id="security">Security</h2>
+      <p>We use Android's app-private storage and platform security controls to protect local information. We also require approval for new webhook origins and recommend HTTPS for network requests. No storage or transmission method is completely secure, so you should avoid placing information on an NFC tag that you would not want another person with physical access to read.</p>
+    </section>
+
+    <section aria-labelledby="children">
+      <h2 id="children">Children's privacy</h2>
+      <p>TagFoundry is a general-purpose NFC utility and is not directed to children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information to us through a support request, contact us so we can address it.</p>
+    </section>
+
+    <section aria-labelledby="changes">
+      <h2 id="changes">Changes to this policy</h2>
+      <p>We may update this policy when TagFoundry's features or legal requirements change. We will update the date at the top and publish the revised policy at the same public URL. Material changes will also be disclosed in the App or its store listing when appropriate.</p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>For questions about this policy or TagFoundry's privacy practices, contact:</p>
+      <address>
+        Email: <a href="mailto:mazkopolo@icloud.com">mazkopolo@icloud.com</a>
+      </address>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 TagFoundry. Privacy Policy.</p>
+    </footer>
+  </main>
+</body>
+</html>
